@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "springwinter",
+  "version": "0.1.0",
+  "description": "Plan and deploy supported applications into your own AWS account with Spring Winter.",
+  "author": {
+    "name": "Spring Winter",
+    "url": "https://springwinter.dev"
+  },
+  "homepage": "https://springwinter.dev",
+  "keywords": [
+    "deployment",
+    "aws",
+    "full-stack",
+    "agents"
+  ],
+  "repository": "https://github.com/SpringWinter-Research/skills",
+  "license": "Apache-2.0"
+}

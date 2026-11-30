@@ -1,0 +1,17 @@
+{
+  "name": "springwinter",
+  "owner": {
+    "name": "Spring Winter"
+  },
+  "plugins": [
+    {
+      "name": "springwinter",
+      "source": "./plugins/springwinter",
+      "description": "Plan and deploy supported applications into your own AWS account with Spring Winter.",
+      "version": "0.1.0"
+    }
+  ],
+  "metadata": {
+    "description": "Spring Winter deployment skill for customer-owned AWS."
+  }
+}

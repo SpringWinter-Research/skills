@@ -1,0 +1,23 @@
+{
+  "files": {
+    ".agents/plugins/marketplace.json": "07d5019ff9dee8e27447eb334e0929eccb2f95792a73d49f390b84d76e1ec7e5",
+    ".claude-plugin/marketplace.json": "4b44a3235397b3c4272e2de2844ce319fca332bf3c67715cc78e7069730131be",
+    ".github/workflows/validate.yml": "3e1cf57c00957c5e29314fc0c4b549c24b0c32271544d414495fc1db8ce431a9",
+    "CHANGELOG.md": "047c3b9471d8248b66dffe45578d8ad84297e105c54986877d62d1d9481ddd60",
+    "CONTRIBUTING.md": "99e86c1e8fef603608b1b46e8bbb998a7d45dfe238af6a11207f1b96f3116988",
+    "LAUNCH.md": "342f4935721d6469561f89103d9188149911dc720b78e12f74e3c88717b34f6c",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "README.md": "b34a6d0283f510f01240f61373df3cd7eaae387a8719c2e2adde1d601d8ee38f",
+    "RELEASE.md": "839ee7acd3480110a555711b4eb01392c0c2f5a72b718205140860bd06d36be1",
+    "SECURITY.md": "6aea3789874b20a600705a319d72e61586b2ce590b7f2c449cb36018997201b7",
+    "VERSION": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67",
+    "package.py": "36d236641bdc5b63407cff5ebbdc2e7b652b49016544ef72ab0467d0a0567061",
+    "plugins/springwinter/.claude-plugin/plugin.json": "27ec40bf3eba0d962aba3264896fd28b96837bc77797b11329d60755c9516d4f",
+    "plugins/springwinter/plugin.json": "1a1cd225b33de66fddf5fca77d58f2df0afbc35cb3a730fd666a145f4330020a",
+    "plugins/springwinter/skills/springwinter/SKILL.md": "10d5ee0916877b20cd0e9968ec3977a5e4a065b2cf62828f3058bfaafbb095d0",
+    "validate.py": "29fc3636b2c073307b8a0320b08f3c950d0d1649b774a44c01b6f28476b94efb"
+  },
+  "format": 1,
+  "package": "skills",
+  "version": "0.1.0"
+}

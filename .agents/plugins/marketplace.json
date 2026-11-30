@@ -1,0 +1,20 @@
+{
+  "name": "springwinter",
+  "interface": {
+    "displayName": "Spring Winter"
+  },
+  "plugins": [
+    {
+      "name": "springwinter",
+      "source": {
+        "source": "local",
+        "path": "./plugins/springwinter"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
